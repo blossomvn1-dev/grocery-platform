@@ -1,0 +1,24 @@
+# .NET
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.sln.docstates
+
+# Node / React
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.pfx
+*.pem
+
+# OS
+.DS_Store
+Thumbs.db
